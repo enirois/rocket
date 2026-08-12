@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clientes · FORJA Gym</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">FORJA<em>gym</em></span>
+      </div>
+      <nav class="nav">
+        <a href="index.html" class="nav-link" data-nav="inicio"><span class="nav-index">01</span> Panel general</a>
+        <a href="clientes.html" class="nav-link" data-nav="clientes"><span class="nav-index">02</span> Clientes</a>
+        <a href="membresias.html" class="nav-link" data-nav="membresias"><span class="nav-index">03</span> Membresias</a>
+      </nav>
+      <div class="sidebar-foot">
+        <span class="foot-label">Cuota mensual</span>
+        <span class="foot-value">$500 MXN</span>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="page-head">
+        <p class="eyebrow">Base de clientes</p>
+        <h1>Clientes</h1>
+        <p class="subhead">Alta, edicion, baja y renovacion de membresias &middot; cuota unica de $500 MXN por mes.</p>
+      </header>
+
+      <section class="toolbar">
+        <form class="search-form" id="filtroForm">
+          <input type="text" id="q" placeholder="Buscar por nombre, telefono o correo...">
+          <select id="estado">
+            <option value="">Todos los estados</option>
+            <option value="activa">Activas</option>
+            <option value="vencida">Vencidas</option>
+          </select>
+          <button class="btn btn-ghost" type="submit">Filtrar</button>
+        </form>
+        <button class="btn btn-accent" id="btnNuevo">+ Nuevo cliente</button>
+      </section>
+
+      <section class="panel">
+        <div id="tablaClientes"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Modal alta / edicion -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="panel panel--narrow">
+      <header class="page-head" style="margin-bottom:1.25rem;">
+        <p class="eyebrow" id="modalEyebrow">Alta de cliente</p>
+        <h1 id="modalTitulo" style="font-size:1.6rem;">Nuevo cliente</h1>
+        <p class="subhead" id="modalSubhead">Al registrar al cliente se activa su primera membresia de 30 dias por $500 MXN.</p>
+      </header>
+      <form class="form" id="clienteForm">
+        <input type="hidden" id="clienteId">
+        <label class="field">
+          <span>Nombre completo</span>
+          <input type="text" id="nombre" required placeholder="Ej. Karina Solis Reyes">
+        </label>
+        <label class="field">
+          <span>Telefono</span>
+          <input type="tel" id="telefono" placeholder="618 123 4567">
+        </label>
+        <label class="field">
+          <span>Correo</span>
+          <input type="email" id="email" placeholder="cliente@correo.com">
+        </label>
+        <div class="cost-preview" id="costPreview">
+          <span>Cuota a cobrar hoy</span>
+          <strong>$500 MXN &middot; 30 dias de acceso</strong>
+        </div>
+        <div class="form-actions">
+          <button class="btn btn-ghost" type="button" id="btnCancelar">Cancelar</button>
+          <button class="btn btn-accent" type="submit" id="btnGuardar">Registrar y cobrar $500</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/db.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/clientes.js"></script>
+</body>
+</html>

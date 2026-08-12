@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panel general · FORJA Gym</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-mark">RK</span>
+        <span class="brand-name">Rocket<em> Gym</em></span>
+      </div>
+      <nav class="nav">
+        <a href="index.html" class="nav-link" data-nav="inicio"><span class="nav-index">01</span> Panel general</a>
+        <a href="clientes.html" class="nav-link" data-nav="clientes"><span class="nav-index">02</span> Clientes</a>
+        <a href="membresias.html" class="nav-link" data-nav="membresias"><span class="nav-index">03</span> Membresias</a>
+      </nav>
+      <div class="sidebar-foot">
+        <span class="foot-label">Cuota mensual</span>
+        <span class="foot-value">$500 MXN</span>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="page-head">
+        <p class="eyebrow">Marcador del dia</p>
+        <h1>Panel general</h1>
+        <p class="subhead">Estado en tiempo real de tu cartera de clientes y membresias.</p>
+      </header>
+
+      <section class="scoreboard" id="scoreboard"></section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Altas y renovaciones recientes</h2>
+          <a class="btn btn-ghost" href="clientes.html">Ver todos los clientes &rarr;</a>
+        </div>
+        <div id="recientes"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/db.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Membresias · FORJA Gym</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">FORJA<em>gym</em></span>
+      </div>
+      <nav class="nav">
+        <a href="index.html" class="nav-link" data-nav="inicio"><span class="nav-index">01</span> Panel general</a>
+        <a href="clientes.html" class="nav-link" data-nav="clientes"><span class="nav-index">02</span> Clientes</a>
+        <a href="membresias.html" class="nav-link" data-nav="membresias"><span class="nav-index">03</span> Membresias</a>
+      </nav>
+      <div class="sidebar-foot">
+        <span class="foot-label">Cuota mensual</span>
+        <span class="foot-value">$500 MXN</span>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="page-head">
+        <p class="eyebrow">Control de vigencia</p>
+        <h1>Membresias</h1>
+        <p class="subhead">Cada barra marca el tiempo restante del ciclo de 30 dias, como un cronometro de serie.</p>
+      </header>
+
+      <section class="tabs" id="tabs"></section>
+
+      <section class="panel">
+        <div id="listaMembresias"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/db.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/membresias.js"></script>
+</body>
+</html>
